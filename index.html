@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SplitEasy — Tip Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── Header ── -->
+  <header>
+    <div class="logo" aria-hidden="true">
+      <div class="logo-icon">
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M3 10h14M10 3v14M5 5l10 10M15 5L5 15"
+                stroke="#0d0f14" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h1>SplitEasy</h1>
+    </div>
+    <p class="tagline">Tip Calculator &amp; Bill Splitter</p>
+  </header>
+
+  <!-- ── Main Card ── -->
+  <main>
+    <div class="card">
+      <div class="card-inner">
+
+        <!-- Left: Inputs -->
+        <section class="inputs-col" aria-label="Bill inputs">
+
+          <!-- Bill Amount -->
+          <div class="field">
+            <p class="section-label">Bill Amount</p>
+            <div class="input-wrap">
+              <span class="input-prefix" aria-hidden="true">Rs</span>
+              <input
+                type="number"
+                id="bill"
+                name="bill"
+                inputmode="decimal"
+                min="0"
+                step="any"
+                placeholder="0.00"
+                aria-label="Bill amount in Rupees"
+                aria-describedby="bill-error"
+                autocomplete="off"
+              />
+            </div>
+            <span class="error-msg" id="bill-error" role="alert" aria-live="polite"></span>
+          </div>
+
+          <!-- Tip Percentage -->
+          <div class="field">
+            <p class="section-label">Tip %</p>
+            <div class="tip-presets" role="group" aria-label="Tip percentage presets">
+              <button class="preset-btn" data-tip="10" aria-pressed="false">10%</button>
+              <button class="preset-btn" data-tip="15" aria-pressed="false">15%</button>
+              <button class="preset-btn" data-tip="20" aria-pressed="false">20%</button>
+              <button class="preset-btn" data-tip="25" aria-pressed="false">25%</button>
+            </div>
+            <div class="custom-tip-wrap input-wrap">
+              <span class="input-prefix" aria-hidden="true">#</span>
+              <input
+                type="number"
+                id="tip"
+                name="tip"
+                inputmode="decimal"
+                min="0"
+                max="100"
+                step="any"
+                placeholder="Custom"
+                aria-label="Custom tip percentage"
+                aria-describedby="tip-error"
+                autocomplete="off"
+              />
+              <span class="input-suffix" aria-hidden="true">%</span>
+            </div>
+            <span class="error-msg" id="tip-error" role="alert" aria-live="polite"></span>
+          </div>
+
+          <!-- Number of People -->
+          <div class="field">
+            <p class="section-label">Number of People</p>
+            <div class="stepper" role="group" aria-label="Number of people">
+              <button class="stepper-btn" id="people-dec"
+                      aria-label="Decrease number of people" type="button">−</button>
+              <input
+                type="number"
+                id="people"
+                name="people"
+                inputmode="numeric"
+                min="1"
+                max="999"
+                value="1"
+                class="stepper-input"
+                aria-label="Number of people"
+                aria-describedby="people-error"
+                autocomplete="off"
+              />
+              <button class="stepper-btn" id="people-inc"
+                      aria-label="Increase number of people" type="button">+</button>
+            </div>
+            <span class="error-msg" id="people-error" role="alert" aria-live="polite"></span>
+          </div>
+
+        </section>
+
+        <!-- Right: Results -->
+        <section
+          class="results-col"
+          aria-label="Calculation results"
+          aria-live="polite"
+          aria-atomic="true"
+        >
+          <p class="results-header">Live Breakdown</p>
+          <div id="results-content">
+            <!-- Populated by app.js -->
+            <div class="placeholder" aria-label="Enter bill details to see results">
+              <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <rect x="6" y="8" width="28" height="24" rx="3"
+                      stroke="currentColor" stroke-width="1.5"/>
+                <path d="M12 16h16M12 20h10M12 24h8"
+                      stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+              <p>Enter a bill amount<br/>to see the split</p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Card Footer -->
+      <div class="card-footer">
+        <button class="reset-btn" id="reset-btn" type="button"
+                aria-label="Reset all fields to default">
+          <svg width="13" height="13" viewBox="0 0 13 13" fill="none" aria-hidden="true">
+            <path d="M2 6.5A4.5 4.5 0 1 0 6.5 2"
+                  stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M2 2v4.5h4.5"
+                  stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Reset
+        </button>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
