@@ -11,11 +11,10 @@ Built with vanilla HTML, CSS, and JavaScript — no framework, no build step.
 
 ### Option 1 — Live (no setup)
 
-```bash
+Open directly in your browser:
 https://bikeeprajapati.github.io/tip-calculator/
-```
 
-### Option 2 — Open directly (simplest)
+### Option 2 — Run locally (simplest)
 
 ```bash
 open index.html          # macOS
@@ -44,12 +43,15 @@ npx serve .
 ---
 
 ## Project Structure
+
+```
 tip-calculator/
 ├── index.html    ← page structure and markup only
 ├── style.css     ← all visual styles and responsive rules
 ├── app.js        ← all logic: state, validation, rendering
 ├── README.md     ← this file
 └── ANSWERS.md    ← assessment Q&A
+```
 
 ---
 
