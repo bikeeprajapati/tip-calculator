@@ -3,11 +3,19 @@
 A single-screen, live-updating tip calculator and bill splitter.
 Built with vanilla HTML, CSS, and JavaScript — no framework, no build step.
 
+**Live Demo:** https://bikeeprajapati.github.io/tip-calculator/
+
 ---
 
 ## How to Run
 
-### Option 1 — Open directly (simplest)
+### Option 1 — Live (no setup)
+
+```bash
+https://bikeeprajapati.github.io/tip-calculator/
+```
+
+### Option 2 — Open directly (simplest)
 
 ```bash
 open index.html          # macOS
@@ -17,7 +25,7 @@ xdg-open index.html      # Linux
 
 No server needed. Just open the file in any modern browser.
 
-### Option 2 — Local dev server (recommended)
+### Option 3 — Local dev server
 
 ```bash
 # Python (comes pre-installed on macOS / Linux):
@@ -36,15 +44,12 @@ npx serve .
 ---
 
 ## Project Structure
-
-```
 tip-calculator/
 ├── index.html    ← page structure and markup only
 ├── style.css     ← all visual styles and responsive rules
 ├── app.js        ← all logic: state, validation, rendering
 ├── README.md     ← this file
 └── ANSWERS.md    ← assessment Q&A
-```
 
 ---
 

@@ -23,7 +23,8 @@ The app is three plain files — `index.html`, `style.css`, `app.js` — with no
 build step and no dependencies beyond Google Fonts (loaded from CDN; falls back
 to system sans-serif if offline).
 
-Deployed URL: *(not deployed — runs locally as described above)*
+Deployed URL: https://bikeeprajapati.github.io/tip-calculator/
+
 
 ---
 
