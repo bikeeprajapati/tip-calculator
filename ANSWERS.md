@@ -25,7 +25,6 @@ to system sans-serif if offline).
 
 Deployed URL: https://bikeeprajapati.github.io/tip-calculator/
 
-
 ---
 
 ## 2. Stack & Design Choices
@@ -125,12 +124,13 @@ to diff in Git, and signals to a reviewer that no thought went into project
 structure. Separating concerns is standard practice and I wanted the commit
 history to reflect that — each file has a clear responsibility.
 
-Beyond structure, the AI used `<form>` with a submit button as the interaction
-container. A form with a submit button is exactly wrong for a live-updating
-calculator with no "calculate" button. I removed the `<form>` wrapper entirely
-and rewired all interaction to `input` event listeners on each field. This is a
-fundamental change to the interaction model, not a style tweak — the brief
-explicitly requires updates to happen as the user types, with no submit step.
+When I reviewed the AI output, I noticed it used a `<form>` with a submit
+button as the interaction container. A form with a submit button is exactly
+wrong for a live-updating calculator with no "calculate" button. I removed the
+`<form>` wrapper entirely and rewired all interaction to `input` event listeners
+on each field. This is a fundamental change to the interaction model, not a
+style tweak — the brief explicitly requires updates to happen as the user types,
+with no submit step.
 
 ---
 
